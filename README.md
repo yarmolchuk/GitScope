@@ -38,25 +38,25 @@ The project follows **MVVM with Clean Architecture** principles, organized into 
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                   Presentation Layer                     │
+│                   Presentation Layer                    │
 │         Views (SwiftUI) ←→ ViewModels (Observable)      │
 └─────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────┐
-│                     Domain Layer                         │
+│                     Domain Layer                        │
 │              Entities + DTOs + Protocols                │
 └─────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────┐
-│                      Data Layer                          │
-│                   GitHubRepository                       │
+│                      Data Layer                         │
+│                   GitHubRepository                      │
 └─────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────┐
-│                 Infrastructure Layer                     │
+│                 Infrastructure Layer                    │
 │               HTTPClient (Actor-based)                  │
 └─────────────────────────────────────────────────────────┘
 ```
